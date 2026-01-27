@@ -1,0 +1,12 @@
+# API Keys and Secrets
+.env
+
+# Logs and Data
+*.csv
+*.log
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+.idea

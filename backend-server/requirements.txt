@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-dotenv
+pandas
+numpy
+rank-bm25
+sentence-transformers
+faiss-cpu
+pypdf
+google-genai
+huggingface-hub
+transformers
+torch
+pydantic

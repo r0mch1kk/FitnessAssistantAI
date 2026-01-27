@@ -1,0 +1,38 @@
+[
+  {
+    "id": "fit001",
+    "title": "Bulgarian Split Squats Technique",
+    "content": "Place one foot behind you on a bench or step. Keep your front foot far enough forward so your knee doesn't go too far past your toes. Drop your back knee toward the floor while keeping your torso upright. Targets: Quads, Glutes, and Core stability.",
+    "tags": ["legs", "strength", "technique"]
+  },
+  {
+    "id": "fit002",
+    "title": "Proper Push-up Form",
+    "content": "Maintain a straight line from head to heels. Hands should be slightly wider than shoulder-width. Lower your chest until it nearly touches the floor, then push back up. Keep your core engaged to prevent lower back sagging.",
+    "tags": ["chest", "bodyweight", "upper body"]
+  },
+  {
+    "id": "nut001",
+    "title": "Post-Workout Nutrition",
+    "content": "A combination of fast-digesting protein (like whey) and complex carbohydrates is ideal within 30-60 minutes after training. This helps kickstart muscle protein synthesis and replenishes glycogen stores.",
+    "tags": ["recovery", "nutrition", "protein"]
+  },
+  {
+    "id": "nut002",
+    "title": "Hydration Guidelines",
+    "content": "Drink at least 500ml of water 2 hours before exercise and 200-300ml every 20 minutes during exercise. For sessions longer than 60 minutes, consider electrolytes to prevent muscle cramps.",
+    "tags": ["hydration", "health", "water"]
+  },
+  {
+    "id": "fit003",
+    "title": "Deadlift Safety Rules",
+    "content": "Keep the bar close to your shins throughout the movement. Your back must remain flat, never rounded. Drive through your heels and finish by standing tall—do not lean back excessively at the top.",
+    "tags": ["back", "deadlift", "safety"]
+  },
+  {
+    "id": "fit004",
+    "title": "Active Recovery Ideas",
+    "content": "On rest days, engage in low-intensity activities like walking, light swimming, or foam rolling. This increases blood flow to muscles without causing additional fatigue.",
+    "tags": ["recovery", "rest", "flexibility"]
+  }
+]
